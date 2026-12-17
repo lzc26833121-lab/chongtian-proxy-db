@@ -1,204 +1,210 @@
 {
-  "version_code": 8,
-  "version_name": "8.0",
-  "notes": "修复TUN未接管(cmfa内核)+Xray FakeDNS+默认mihomo+增量补丁更新",
-  "sha256": "16f79942b4ce75f152f8fa74ffcf9319b62cb252e1a28f3c44acde1a01f3c443",
-  "size": 39846721,
+  "version_code": 9,
+  "version_name": "9.0",
+  "notes": "节点组顺畅网络置顶+切节点不跳顶+速度调优(mixed栈/MTU9000)+控制中心磁贴一键开关",
+  "sha256": "0ab2b70055cdd5aa26ae41508b59d254e34c217f1a192951d8143588d29c91cb",
+  "size": 39850887,
   "parts": [
     {
-      "name": "chongtian-proxy-v8.apk.part01.b64",
+      "name": "chongtian-proxy-v9.apk.part01.b64",
       "size": 1048576,
-      "sha256": "f7c6f50e63fc8a7238992f08c33b08bd5120a3e074947f9eec13e8219470d711"
+      "sha256": "6631435df5bbfd03f1d367ad6a10a085360da3f0a320f4c1910f246ca4da2be9"
     },
     {
-      "name": "chongtian-proxy-v8.apk.part02.b64",
+      "name": "chongtian-proxy-v9.apk.part02.b64",
       "size": 1048576,
-      "sha256": "6acada310b897a639c8ee9e9c00aa7e61d57798cb6b239d4102a3d67fe48302d"
+      "sha256": "23cbbb2eada57d5f1fb71fefcd1f02383e49b547b304e76b7b7740c873ba5fd5"
     },
     {
-      "name": "chongtian-proxy-v8.apk.part03.b64",
+      "name": "chongtian-proxy-v9.apk.part03.b64",
       "size": 1048576,
-      "sha256": "eaf754fac50b2ba14827eab0b9c17af03f7361ae8ad9bcbf76f83ed225115aff"
+      "sha256": "10059af0395cc27812280db270a446fc33b137f0c5be68fdbcbe36d81567a66d"
     },
     {
-      "name": "chongtian-proxy-v8.apk.part04.b64",
+      "name": "chongtian-proxy-v9.apk.part04.b64",
       "size": 1048576,
-      "sha256": "6711f8016c2c38ccf88b4fc44d984439a68ec1efedf3e81767a5fb4577c4c4d1"
+      "sha256": "f801ed4fe373b58f70d5273b08b8added7f289d465895b2b350d4a5b86d727b0"
     },
     {
-      "name": "chongtian-proxy-v8.apk.part05.b64",
+      "name": "chongtian-proxy-v9.apk.part05.b64",
       "size": 1048576,
-      "sha256": "7ac7e1935d9178e42ff5bc5f684b402b6b4dbbc9593c584f262fc376286cb72f"
+      "sha256": "65b9a2a0442fac79ee1f96176d45c82e4e69d263fbd13c8a8496fa81ddf2e2f2"
     },
     {
-      "name": "chongtian-proxy-v8.apk.part06.b64",
+      "name": "chongtian-proxy-v9.apk.part06.b64",
       "size": 1048576,
-      "sha256": "7ff16217182bd33af095b4370e6ed0d4f611436a25951dc56d8d0486f5db818b"
+      "sha256": "c9d414dd033034251826d3396545d39d506a6bbbaf0186987a9ac86e4a47bc9e"
     },
     {
-      "name": "chongtian-proxy-v8.apk.part07.b64",
+      "name": "chongtian-proxy-v9.apk.part07.b64",
       "size": 1048576,
-      "sha256": "c97d5b507bb09f739de50b223a5087ffb5683b461e05b08c8b99c8f49ac778b0"
+      "sha256": "ba708b64e7dbf5e0c7569b9598476d8d270eeb941cf3baff560e5c77b9ea755d"
     },
     {
-      "name": "chongtian-proxy-v8.apk.part08.b64",
+      "name": "chongtian-proxy-v9.apk.part08.b64",
       "size": 1048576,
-      "sha256": "bfa8f591a560ee0f94b21eff4cb636391b0d3db790f9ff36f07d29696cc2965c"
+      "sha256": "b81973b8787b1ac2e92f8c317ad960e92b73af6a8a4cde43ef299296e2ab7d6e"
     },
     {
-      "name": "chongtian-proxy-v8.apk.part09.b64",
+      "name": "chongtian-proxy-v9.apk.part09.b64",
       "size": 1048576,
-      "sha256": "060b3b0de8237293c0633287325ed9229d7d58d063f71f1a4da3268d484c4771"
+      "sha256": "18fc94ce1c6bde5528ded40654c7d94816e2af72d22f4bc6ba0fa1639d70a147"
     },
     {
-      "name": "chongtian-proxy-v8.apk.part10.b64",
+      "name": "chongtian-proxy-v9.apk.part10.b64",
       "size": 1048576,
-      "sha256": "b7a165dc31a8de17c4381b6eb901fa2c0f4cc17e9776f2b673faf42e5c2e8361"
+      "sha256": "e955dd9fff6460986ca4cbeb3a8c8e9cbce7983a60f6d86ccc4be81a4e6fe173"
     },
     {
-      "name": "chongtian-proxy-v8.apk.part11.b64",
+      "name": "chongtian-proxy-v9.apk.part11.b64",
       "size": 1048576,
-      "sha256": "a83314ba507f948f6e53e26b2f024b32ef6fd1badd1d19d6f2d20799ea40ccf2"
+      "sha256": "d515dcd6699b750d3be835ff9dbed57c134435235da65cf1a3485f3de4085c32"
     },
     {
-      "name": "chongtian-proxy-v8.apk.part12.b64",
+      "name": "chongtian-proxy-v9.apk.part12.b64",
       "size": 1048576,
-      "sha256": "f2bebd7ca8e0195bbbdc5f6d19495a632ac73f92ee3dbbe150ebc7843d82be3e"
+      "sha256": "5d0d3ec0289c56b18b8a03cce57ce8f4f25945405dd732c5159f7311575236b9"
     },
     {
-      "name": "chongtian-proxy-v8.apk.part13.b64",
+      "name": "chongtian-proxy-v9.apk.part13.b64",
       "size": 1048576,
-      "sha256": "13dbcd7a89dea1fbb34867ea51ab6f0adb880e25ed733fd62a850bd8383fe5ac"
+      "sha256": "3f611f89cf37ce3f0722e1a48bbada1b508c09521127b133a6523a9fd35f51b7"
     },
     {
-      "name": "chongtian-proxy-v8.apk.part14.b64",
+      "name": "chongtian-proxy-v9.apk.part14.b64",
       "size": 1048576,
-      "sha256": "e7025048b0d447f533af5ae23ee2659272315b997a52146c0657ca12f7dae025"
+      "sha256": "30f3cb4126af13d059352806da9b38fc5696a390645cc39cbad336ef862d8825"
     },
     {
-      "name": "chongtian-proxy-v8.apk.part15.b64",
+      "name": "chongtian-proxy-v9.apk.part15.b64",
       "size": 1048576,
-      "sha256": "877372f77959d79d83e08842efa9111ee8392243adf7aa5a36a0273e99d24e3a"
+      "sha256": "522684de678a40b3a0d1988f54249d0138a92184a6115fbfb368df6d6b98844d"
     },
     {
-      "name": "chongtian-proxy-v8.apk.part16.b64",
+      "name": "chongtian-proxy-v9.apk.part16.b64",
       "size": 1048576,
-      "sha256": "7811cf7a1e9b05d1891a5b02c79e262a78052ec50cbc3dd32bff9526108f50dc"
+      "sha256": "eae7d995797386fd91e45be4850e211aeae062559c8651a56290fc367e137642"
     },
     {
-      "name": "chongtian-proxy-v8.apk.part17.b64",
+      "name": "chongtian-proxy-v9.apk.part17.b64",
       "size": 1048576,
-      "sha256": "a83d3d7225d7868c603742582e62c11271b3a66671c51ea364a335b25af48905"
+      "sha256": "fe954f90f89d9d7bd139aacf734361d751272077b008d003680ab2a5103c63ae"
     },
     {
-      "name": "chongtian-proxy-v8.apk.part18.b64",
+      "name": "chongtian-proxy-v9.apk.part18.b64",
       "size": 1048576,
-      "sha256": "7dfb26430ddf64c526a3367a8d0dc4186c05ad92304883ce24aa43c4f95a9aa2"
+      "sha256": "e62f1eecc730513253a5c68b832d34b20639e1166c1823d9515f6378f1347790"
     },
     {
-      "name": "chongtian-proxy-v8.apk.part19.b64",
+      "name": "chongtian-proxy-v9.apk.part19.b64",
       "size": 1048576,
-      "sha256": "cbce79865ef2e5e79ae4ea5a906e2626d7d3c55ad291c0d1942e9ac9d6b62fd0"
+      "sha256": "0db996266f0cd2dce6c3a4acb4ea63b883c813590e8ac023df4b605755febd25"
     },
     {
-      "name": "chongtian-proxy-v8.apk.part20.b64",
+      "name": "chongtian-proxy-v9.apk.part20.b64",
       "size": 1048576,
-      "sha256": "485eb1ca81a72db62c38e4573f7c369efb5e487d8f5bcc81a940bf5bb3685e38"
+      "sha256": "7686c8ed7bf2d0dab9f0d5fab60dc2fcfdae6782c77c52ede9d77fd773e55000"
     },
     {
-      "name": "chongtian-proxy-v8.apk.part21.b64",
+      "name": "chongtian-proxy-v9.apk.part21.b64",
       "size": 1048576,
-      "sha256": "c1d285f0e6e241558c123ec22cdc3ed9d00f9a9a04f42f02fb2bdcaa1c65a0e1"
+      "sha256": "183da1e2f5b88a6f008fe86ed37537e6f13b7acb9ec0d6d0d9ad84684ea9dff0"
     },
     {
-      "name": "chongtian-proxy-v8.apk.part22.b64",
+      "name": "chongtian-proxy-v9.apk.part22.b64",
       "size": 1048576,
-      "sha256": "c8c2ccf386a085cc3cd7006fcec2a358f076d674bc667e0d76cfea6586bab066"
+      "sha256": "dffe7d760469ad3b8c2b5f2a79620e40cc8cd4bfb76592a0bf4dab72f27d9e89"
     },
     {
-      "name": "chongtian-proxy-v8.apk.part23.b64",
+      "name": "chongtian-proxy-v9.apk.part23.b64",
       "size": 1048576,
-      "sha256": "ac2abb7dcd71d8db80a90c2a9720caf5a1156b1fbb50f09df78937c3e1155ff4"
+      "sha256": "865674981dd31697753533f9106943a582bcc947ae729e1d8a221a0f49efea7e"
     },
     {
-      "name": "chongtian-proxy-v8.apk.part24.b64",
+      "name": "chongtian-proxy-v9.apk.part24.b64",
       "size": 1048576,
-      "sha256": "8d1e813011508faf214f91c382618314e447926ebc616fd7f09747e0919fcd7a"
+      "sha256": "06ddeb7dccc79d9d52e5a936fe38158ce0a517c86a8d43ec88db4537f02903b7"
     },
     {
-      "name": "chongtian-proxy-v8.apk.part25.b64",
+      "name": "chongtian-proxy-v9.apk.part25.b64",
       "size": 1048576,
-      "sha256": "ca1f55fb8e82d90cb4bedd6641a37e3775b3e038f1a063c46b7db10695604e16"
+      "sha256": "154405dc2f19530882124f171b1a283e7c3d684402b5642e39fb967c2feedcba"
     },
     {
-      "name": "chongtian-proxy-v8.apk.part26.b64",
+      "name": "chongtian-proxy-v9.apk.part26.b64",
       "size": 1048576,
-      "sha256": "f9c3beae04d543568a9b004dd29d8ee0b2b72d3aff1effcd03e3f45208a2a5d7"
+      "sha256": "30807ebf0297f25735715c51aa42d3db128e07f7e5ba87dce168d2f0044dac45"
     },
     {
-      "name": "chongtian-proxy-v8.apk.part27.b64",
+      "name": "chongtian-proxy-v9.apk.part27.b64",
       "size": 1048576,
-      "sha256": "a4be082f1f2a8f056f5d7409d45a8a996e8904e29b711ec982dec1c842236cb4"
+      "sha256": "d49373dfc270c35c5117994def231da3b2e9204788537cefbcc3b6b04174e8ed"
     },
     {
-      "name": "chongtian-proxy-v8.apk.part28.b64",
+      "name": "chongtian-proxy-v9.apk.part28.b64",
       "size": 1048576,
-      "sha256": "370fe21ff182105610d6d1aceb6828d9a5027f36203b068381a87df21f094adf"
+      "sha256": "3c38ab35d38c28a45468fd80f53df2649fe879eca435d6608ecf749761ed6f55"
     },
     {
-      "name": "chongtian-proxy-v8.apk.part29.b64",
+      "name": "chongtian-proxy-v9.apk.part29.b64",
       "size": 1048576,
-      "sha256": "e4b76b1bcdc4294c7ad86a8a3bb4ad63f46174b01cfcd010d32f73d0b86e9874"
+      "sha256": "a441804b7abf91a1c64bb2d32ba14e0955e1f20200eadff2287c9289d163399f"
     },
     {
-      "name": "chongtian-proxy-v8.apk.part30.b64",
+      "name": "chongtian-proxy-v9.apk.part30.b64",
       "size": 1048576,
-      "sha256": "c32ce9d0f8ed707688faec17eb0b9abb6428b6de7c22069d7e4bc218b048249c"
+      "sha256": "d2db563305ac284644713a6447a466bb183c401f476f3fcfb2ed7d4895e5f89c"
     },
     {
-      "name": "chongtian-proxy-v8.apk.part31.b64",
+      "name": "chongtian-proxy-v9.apk.part31.b64",
       "size": 1048576,
-      "sha256": "09572df94fed7a96a158838e87c1cfe5a5d8c1e224aabdc696d6d9a81314719f"
+      "sha256": "2f0dd2c8d2597b3b434deb357d9a9ed1d024d89bb01513e3aafb153cdb0885a1"
     },
     {
-      "name": "chongtian-proxy-v8.apk.part32.b64",
+      "name": "chongtian-proxy-v9.apk.part32.b64",
       "size": 1048576,
-      "sha256": "a8e680566252224f6d8344b6067d30fb75f0fe19412a6b491e629a5f62814b0c"
+      "sha256": "2142a1818ab0c14d608cea630340faaa346eef5b8fc94af35732a933e883d016"
     },
     {
-      "name": "chongtian-proxy-v8.apk.part33.b64",
+      "name": "chongtian-proxy-v9.apk.part33.b64",
       "size": 1048576,
-      "sha256": "d03b49bdfed0ff4b0e73570296e4b61a5105578f87322ddbe816f9da9cd19bd5"
+      "sha256": "f1b026a75be305ea1bae4dfcb037ed538acce94729e0be63e59c5b36230289fa"
     },
     {
-      "name": "chongtian-proxy-v8.apk.part34.b64",
+      "name": "chongtian-proxy-v9.apk.part34.b64",
       "size": 1048576,
-      "sha256": "0623d4d9a62b22a6900344e76f02aadcf43907745af0612e4773be5fbc4ef669"
+      "sha256": "789c51bf73dba2eab90166f902abd5378c3149e1896f52fc2d29d4e22aaefe01"
     },
     {
-      "name": "chongtian-proxy-v8.apk.part35.b64",
+      "name": "chongtian-proxy-v9.apk.part35.b64",
       "size": 1048576,
-      "sha256": "1188c09331e130f1dd1fadc828ad0b587e0544ed2aa20038a6ac35cf2f944f4c"
+      "sha256": "5663ca489561a9e442e96419ed9a0e41790c26b4cf71cea749f6e5cb405f4000"
     },
     {
-      "name": "chongtian-proxy-v8.apk.part36.b64",
+      "name": "chongtian-proxy-v9.apk.part36.b64",
       "size": 1048576,
-      "sha256": "d7ba3f862c20752067d7861b811841cdf06359cb89da0530a60b34764b16ee2b"
+      "sha256": "928e36d536a8d7887b6c86bc146cde70424439fe8b8ce45deb0c7c964b5c451a"
     },
     {
-      "name": "chongtian-proxy-v8.apk.part37.b64",
+      "name": "chongtian-proxy-v9.apk.part37.b64",
       "size": 1048576,
-      "sha256": "2468fcbd1b5bfe20daef5a7cead7323d3e3ce98517cc33129fea9994c13e8685"
+      "sha256": "6294e9feff652cedfe9b11a53a4e3cb9b4a45d77b6a50b6408cea1c63d7ca932"
     },
     {
-      "name": "chongtian-proxy-v8.apk.part38.b64",
+      "name": "chongtian-proxy-v9.apk.part38.b64",
       "size": 1048576,
-      "sha256": "1af11e486bd57b2e8ade08fcc1a72c5008efec74d9a3e0bfae0b7381b9144dcf"
+      "sha256": "3582577f4be29d7365a52f43bdd07e3daeba7d6be40e982d968eead530238e7b"
     },
     {
-      "name": "chongtian-proxy-v8.apk.part39.b64",
-      "size": 833,
-      "sha256": "9a95a0f9440ab921aab86575eb741adabe0d09c0661b93944389f74069da69d6"
+      "name": "chongtian-proxy-v9.apk.part39.b64",
+      "size": 4999,
+      "sha256": "3b3d5730a0aea2d791f558b2abcdc193c9e596a23cb6a3b3c7f662243ecc3688"
     }
-  ]
+  ],
+  "patch": {
+    "from_version": 8,
+    "name": "chongtian-proxy-v8-to-v9.patch.b64",
+    "size": 110951,
+    "sha256": "89f7810a023de3aa54d3aee8e7cfea32b1e69465a3e2a897e7c60d6896a7fd4a"
+  }
 }
