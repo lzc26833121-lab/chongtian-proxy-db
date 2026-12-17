@@ -1,9 +1,9 @@
 {
-  "version_code": 14,
-  "version_name": "14.0",
-  "notes": "默认gvisor协议栈(真机实测可用)+保持QUIC禁用",
-  "sha256": "8f44c7c1be6c50ed93310d73ba95b30dfff24159c40740261131c9ced078b923",
-  "size": 39859593,
+  "version_code": 15,
+  "version_name": "15.0",
+  "notes": "首页折叠+高级深色主页+流量曲线/动画，配置重命名，订阅自动更新，磁贴双击选最快，扫码导入，五击版本号更新日志",
+  "sha256": "364ade7742c7b743f5e9044825cd9fbf7a5e16fc4b1cb7cb7b531fed506b7bc4",
+  "size": 40134025,
   "parts": [
     {
       "name": "chongtian-proxy-v14.apk.part01.b64",
@@ -202,9 +202,9 @@
     }
   ],
   "patch": {
-    "from_version": 13,
-    "name": "chongtian-proxy-v13-to-v14.patch.b64",
-    "size": 114674,
-    "sha256": "fc5539c178e502bccdb35f00d08ed7fc5dda158df5db93d3a22be31dfea4bca3"
+    "from_version": 14,
+    "name": "chongtian-proxy-v14-to-v15.patch.b64",
+    "size": 389106,
+    "sha256": "28b6d34ff0dd77ffe5790d1d7f9921f3cc869a4771fc0777328852176692b62e"
   }
 }
