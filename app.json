@@ -1,0 +1,40 @@
+{
+  "version_code": 8,
+  "version_name": "8.0",
+  "notes": "修复TUN未接管(cmfa内核)+Xray FakeDNS+默认mihomo+增量补丁更新",
+  "sha256": "16f79942b4ce75f152f8fa74ffcf9319b62cb252e1a28f3c44acde1a01f3c443",
+  "size": 39846721,
+  "parts": [
+    {
+      "name": "chongtian-proxy-v8.apk.part01.b64",
+      "size": 8388608,
+      "sha256": "df1d1494f72f3df8838ac0f6e0174e937119fe072a57762ebb58f7da3e4485bb"
+    },
+    {
+      "name": "chongtian-proxy-v8.apk.part02.b64",
+      "size": 8388608,
+      "sha256": "23aed2284e8cf674a1326387665f0007092208507b07eb97036f1edac1e61d5e"
+    },
+    {
+      "name": "chongtian-proxy-v8.apk.part03.b64",
+      "size": 8388608,
+      "sha256": "14222f4de02879d3fdde38cbde2fb4112f40a45ebab151b8811377cba3ee301f"
+    },
+    {
+      "name": "chongtian-proxy-v8.apk.part04.b64",
+      "size": 8388608,
+      "sha256": "8732bd491b49af9c5791b6cee6d68647aa0c27e4c09fed61bc15409cef0f0bdf"
+    },
+    {
+      "name": "chongtian-proxy-v8.apk.part05.b64",
+      "size": 6292289,
+      "sha256": "9030cb40db6d572b503216d115acba9372e2873eaa73d3babd40e831859a2cbd"
+    }
+  ],
+  "patch": {
+    "from_version": 7,
+    "name": "chongtian-proxy-v7-to-v8.patch.b64",
+    "size": 34203573,
+    "sha256": "1de6aa69403d380f5d090d470e02ccd75212e1f6c000367955066627bd8c0cfa"
+  }
+}
