@@ -1,7 +1,7 @@
 {
   "version_code": 15,
   "version_name": "15.0",
-  "notes": "首页折叠+高级深色主页+流量曲线/动画，配置重命名，订阅自动更新，磁贴双击选最快，扫码导入，五击版本号更新日志",
+  "notes": "首页折叠+高级深色主页+流量曲线/动画，配置重命名，订阅自动更新，磁贴双击选最快，扫码导入，五击版本号更新日志（v12直达补丁）",
   "sha256": "364ade7742c7b743f5e9044825cd9fbf7a5e16fc4b1cb7cb7b531fed506b7bc4",
   "size": 40134025,
   "parts": [
@@ -202,8 +202,8 @@
     }
   ],
   "patch": {
-    "from_version": 14,
-    "name": "chongtian-proxy-v14-to-v15.patch.b64",
+    "from_version": 12,
+    "name": "chongtian-proxy-v12-to-v15.patch.b64",
     "size": 389106,
     "sha256": "28b6d34ff0dd77ffe5790d1d7f9921f3cc869a4771fc0777328852176692b62e"
   }
